@@ -6,4 +6,4 @@ The main features of this protocol are:
 * Low-flow anesthesia unit ([link](https://www.kentscientific.com/products/somnosuite/))
 
 ## Overview workflow
-[![Alt text](https://img.youtube.com/vi/IYKLBER-zqM/0.jpg)](https://www.youtube.com/watch?v=IYKLBER-zqM)
+<img src="https://github.com/wAOndering/SteroProtocol/wiki/images/overview.png" width="175">
