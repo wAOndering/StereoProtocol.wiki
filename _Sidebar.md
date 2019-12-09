@@ -1,3 +1,4 @@
+  * [Home](./Home)
   * [Setup](./Setup)
     * [Drill](./Setup%3A-Drill)
     * [Syringe](./Setup%3A-Syringe)
