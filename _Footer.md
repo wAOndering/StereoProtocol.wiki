@@ -1,1 +1,1 @@
-![]<img src="https://raw.githubusercontent.com/wiki/wAOndering/StereoProtocol/images/overview.jpg?token=ANGMYF2VLKW4DGP75WB4IEC563VBK" width="175">
+<img src="https://raw.githubusercontent.com/wiki/wAOndering/StereoProtocol/images/overview.jpg?token=ANGMYF2VLKW4DGP75WB4IEC563VBK" width="750">
