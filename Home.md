@@ -6,4 +6,4 @@ The main features of this protocol are:
 * Low-flow anesthesia unit ([link](https://www.kentscientific.com/products/somnosuite/))
 
 ## Overview workflow --
-<img src="https://raw.githubusercontent.com/wiki/wAOndering/StereoProtocol/images/overview.jpg?token=ANGMYF2VLKW4DGP75WB4IEC563VBK" width="750">
+<img src="https://raw.githubusercontent.com/wiki/wAOndering/StereoProtocol/images/overview.png?token=ANGMYF7CDA426NFCEHZFQRS563YNK" width="750">
