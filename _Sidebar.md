@@ -2,7 +2,7 @@
     * [Drill](./Setup%3A-Drill)
     * [Syringe](./Setup%3A-Syringe)
     * [Ferrule](./Setup%3A-Ferrule)
-  * [Calibratino](./Calibration)
+  * [Calibration](./Calibration)
     * [Drill / syringe / ferrule](./Calibration%3A-Command-line-modifiers)
     * [Default mode (enquire)](./Calibration%3A-Default-mode-(enquire))
     * [Tutorial mode](./Calibration%3A-Tutorial-mode)
