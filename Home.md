@@ -10,11 +10,14 @@ The main features of this protocol are:
 
 ## Contents
 ### Home
-### Setup
-* stereotax
-* anesthesia
-### Calibration
-* stereotax
-* anesthesia
-### Shortcuts
+### [Setup](https://github.com/wAOndering/StereoProtocol/wiki/Setup)
+* [stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Setup_stereotax)
+* [anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Setup_anesthesia)
+
+### [Calibration](https://github.com/wAOndering/StereoProtocol/wiki/Calibration)
+* [stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Calibration_stereotax)
+* [anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Calibration_anesthesia)
+
+### [Shortcuts](https://github.com/wAOndering/StereoProtocol/wiki/Shortcuts)
+
 ## Overview workflow
