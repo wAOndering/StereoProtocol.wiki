@@ -16,22 +16,24 @@ The main features of this protocol are:
 ## Navigation tips
 * `ctl+click`  to open links in new tab (blue/underline blue text)
 * `Settings/playback speed` change the play back speed for [videos](https://github.com/wAOndering/StereoProtocol/wiki/Home#video-list). Videos are recorded in realtime to provide an estimate of the time required per operation.
+
 ## Contents
-    ### Home
-    ### [Setup]
-    * [stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Setup#stereotax-setup)
-    * [anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Setup#anesthesia-setup)
 
-    ### Calibration
-    * [stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#stereotax-calibration)
-    * [anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#anesthesia-calibration)
+### Home
+### Setup
+* [stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Setup#stereotax-setup)
+* [anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Setup#anesthesia-setup)
 
-     ### Surgery
-    * [Animal placement in the frame]()
-    * [Cranial window]()
-    * [Injection]()
+### Calibration
+* [stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#stereotax-calibration)
+* [anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#anesthesia-calibration)
 
-    ### [Shortcuts](https://github.com/wAOndering/StereoProtocol/wiki/Shortcuts)
+### Surgery
+* [Animal placement in the frame]()
+* [Cranial window]()
+* [Injection]()
+
+### Shortcuts ([list](https://github.com/wAOndering/StereoProtocol/wiki/Shortcuts))
 ## Video list
-* Stereotaxic tools calibration on a reference point ([video]("https://drive.google.com/open?id=1mhI4J2oaV2arqhoE9Om3m_zilhrMeRT9"))
+* Stereotaxic tools calibration on a reference point ([video](https://drive.google.com/open?id=1mhI4J2oaV2arqhoE9Om3m_zilhrMeRT9))
 ## Workflow overview
