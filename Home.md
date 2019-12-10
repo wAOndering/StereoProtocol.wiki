@@ -35,5 +35,6 @@ The main features of this protocol are:
 
 ### Shortcuts ([list](https://github.com/wAOndering/StereoProtocol/wiki/Shortcuts))
 ## Video list
-* Stereotaxic tools calibration on a reference point ([video](https://drive.google.com/open?id=1mhI4J2oaV2arqhoE9Om3m_zilhrMeRT9))
+* `Cannula & Ferrule:` setting them up ([video](https://drive.google.com/open?id=1LK0TTj7fifvsTdgmTtgx6zLej1gBYAU9))
+* `Calibration:` stereotaxic tools calibration on a reference point ([video](https://drive.google.com/open?id=1mhI4J2oaV2arqhoE9Om3m_zilhrMeRT9))
 ## Workflow overview
