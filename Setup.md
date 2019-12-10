@@ -23,6 +23,14 @@ _by using the ferrule as a cannula holder or using it to hold custom made cannul
 
 ## Syringe
 ## Ferrule
+
+The process presented here is done with a fiber optic cannula ([CFML12L10](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=6036&pn=CFML12L10)). This can be performed with:
+* `light delivery` fiber optic cannula (eg. [CFML12L10](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=6036&pn=CFML12L10))
+* `drug delivery` infusion cannula ([catalog](http://www.invivo1.com/))
+* `in vivo imaging` GRIN lens (_care should be taken to not damage the lens while holding it with the ferrule. Heat-shrink tubing surrounding the lens at the level of the ferrule that attaches the lens could be used **not tested**_)
+
+_Note: for fiber optic cannula tapered fiber could also be considered and advantageous for some application_ [article](https://www.nature.com/articles/s41598-018-22790-z)
+
 ## Drill
 
 # Anesthesia setup
