@@ -1,5 +1,8 @@
+[stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Setup#stereotax-setup)
+[anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Setup#anesthesia-setup)
+
 # Stereotax setup
-The main tools for the stereotax are ([link for setup](https://github.com/wAOndering/StereoProtocol/wiki/Setup_stereotax)):
+The main tools for the stereotax are :
 1. The drill:
     * to perform small craniotomy for virus injection (diameter of the drill and/or of the syringe)
     * to perform  craniotomy for downstream imaging of physiology (0.5mm diameter and above)
