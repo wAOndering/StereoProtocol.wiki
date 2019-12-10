@@ -2,7 +2,7 @@
   * [Setup](./Setup)
     * [Stereotax](./Setup%3A-Stereotax)
     * [Anesthesia Unit](./Setup%3A-Anesthesia)
-  * [Calibration](./Calibration)
+  * [Calibration](./Calibration.)
     * [Stereotax](./Calibration%3A-Stereotax)
     * [Anesthesia Unit](./Calibration%3A-Anesthesia)
   * [Usage](./Usage)
