@@ -7,3 +7,4 @@
     * [Anesthesia Unit](./Calibration%3A-Anesthesia)
   * [Usage](./Usage)
   * [Shortcuts](./Shortcuts)
+  * [Troubleshooting](./Troubleshooting)

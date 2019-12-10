@@ -3,9 +3,9 @@ The main tools for the stereotax are ([link for setup](https://github.com/wAOnde
 1. The drill:
     * to perform small craniotomy for virus injection (diameter of the drill and/or of the syringe)
     * to perform  craniotomy for downstream imaging of physiology (0.5mm diameter and above)
-1. The syringe:
+2. The syringe:
     * enable the delivery of virus
-2. The ferrule:
+3. The ferrule:
     * enable implantation of optic fiber for optogenetics
     * enable implantation of GRIN lens  
 _by using heat-shrink tubing around the GRIN lens where the ferrule will hold the lens_
@@ -15,3 +15,7 @@ _by using the ferrule as a cannula holder or using it to hold custom made cannul
 <img src="https://raw.githubusercontent.com/wiki/wAOndering/StereoProtocol/images/toolsAll.png?token=ANGMYF6I7XLDR6XTLWWYOJK57BN6K" width="750">
 
 # Anesthesia setup
+The default settings described below are for using isofluorane and room air
+1. Induction parameters
+2. Sustained parameters
+3. Body temp parameters
