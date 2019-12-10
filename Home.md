@@ -8,4 +8,13 @@ The main features of this protocol are:
 * Stereotaxic robot ([external product website](https://www.cambridgeneurotech.com/robotic-stereotaxic-surgery))
 * Low-flow anesthesia unit ([external product website](https://www.kentscientific.com/products/somnosuite/))
 
+## Contents
+### Home
+### Setup
+* stereotax
+* anesthesia
+### Calibration
+* stereotax
+* anesthesia
+### Shortcuts
 ## Overview workflow
