@@ -12,7 +12,7 @@ _by using heat-shrink tubing around the GRIN lens where the ferrule will hold th
     * cannula implantation  
 _by using the ferrule as a cannula holder or using it to hold custom made cannula hodlers_
 
-<img src="https://raw.githubusercontent.com/wiki/wAOndering/StereoProtocol/images/toolsAll.png?token=ANGMYF6I7XLDR6XTLWWYOJK57BN6K" width="750">
+<img src="https://github.com/wAOndering/StereoProtocol/wiki/images/toolsAll.png" width="750">
 
 # Anesthesia setup
 The default settings described below are for using isofluorane and room air
