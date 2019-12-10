@@ -1,7 +1,0 @@
-  * [Home](./Home)
-  * [Setup](./Setup)
-    * [Stereotax](./Setup%3A-Stereotax)
-    * [Anesthesia Unit](./Setup%3A-Anesthesia)
-  * [Usage](./Usage)
-  * [Shortcuts](./Shortcuts)
-  * [Troubleshooting](./Troubleshooting)
