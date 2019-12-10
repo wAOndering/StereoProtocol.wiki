@@ -1,5 +1,5 @@
-[Stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#stereotax-setup) // 
-[Anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Setup#anesthesia-setup)
+[Stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#stereotax-calibration) // 
+[Anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#anesthesia-calibration)
 
 # Stereotax calibration
 ## initial calibration
