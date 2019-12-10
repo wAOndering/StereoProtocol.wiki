@@ -7,7 +7,9 @@ This is an overview of a protocol for mouse stereotaxic surgeries.
 The main features of this protocol are:
 * Stereotaxic robot ([external product website](https://www.cambridgeneurotech.com/robotic-stereotaxic-surgery))
 * Low-flow anesthesia unit ([external product website](https://www.kentscientific.com/products/somnosuite/))
-
+## Navigation
+* `ctl+click`  to open links in new tab (blue/underline blue text)
+* `
 ## Contents
 ### Home
 ### [Setup](https://github.com/wAOndering/StereoProtocol/wiki/Setup)
