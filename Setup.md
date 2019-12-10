@@ -3,6 +3,7 @@
 
 # Stereotax setup
 The main tools for the stereotax are :
+<img src="https://github.com/wAOndering/StereoProtocol/wiki/images/toolsAll.png" width="750">
 1. The drill:
     * to perform small craniotomy for virus injection (diameter of the drill and/or of the syringe)
     * to perform  craniotomy for downstream imaging of physiology (0.5mm diameter and above)
@@ -15,7 +16,7 @@ _by using heat-shrink tubing around the GRIN lens where the ferrule will hold th
     * cannula implantation  
 _by using the ferrule as a cannula holder or using it to hold custom made cannula hodlers_
 
-<img src="https://github.com/wAOndering/StereoProtocol/wiki/images/toolsAll.png" width="750">
+
 
 # Anesthesia setup
 The default settings described below are for using isofluorane and room air
