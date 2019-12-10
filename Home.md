@@ -14,9 +14,14 @@ The main features of this protocol are:
 * [stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Setup_stereotax)
 * [anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Setup_anesthesia)
 
-### [Calibration](https://github.com/wAOndering/StereoProtocol/wiki/Calibration)
+### [Calibration]
 * [stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Calibration_stereotax)
 * [anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Calibration_anesthesia)
+
+### Surgery
+* [Animal placement in the frame](https://github.com/wAOndering/StereoProtocol/wiki/Calibration_stereotax)
+* [Cranial window](https://github.com/wAOndering/StereoProtocol/wiki/Calibration_anesthesia)
+* [Injection](https://github.com/wAOndering/StereoProtocol/wiki/Calibration_anesthesia)
 
 ### [Shortcuts](https://github.com/wAOndering/StereoProtocol/wiki/Shortcuts)
 
