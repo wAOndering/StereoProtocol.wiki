@@ -2,6 +2,7 @@
 [Navigation tips](https://github.com/wAOndering/StereoProtocol/wiki/Home#navigation-tips) //
 [Contents](https://github.com/wAOndering/StereoProtocol/wiki/Home#contents) //
 [Worflow](https://github.com/wAOndering/StereoProtocol/wiki/Home#workflow-overview) //
+[Video list](https://github.com/wAOndering/StereoProtocol/wiki/Home#video-list)
 
 ## Protocol for adult mouse stereotaxic surgeries
 
@@ -14,7 +15,7 @@ The main features of this protocol are:
 
 ## Navigation tips
 * `ctl+click`  to open links in new tab (blue/underline blue text)
-* `
+* `Settings/playback speed` change the play back speed for 
 ## Contents
 ### Home
 ### [Setup](https://github.com/wAOndering/StereoProtocol/wiki/Setup)
@@ -31,5 +32,5 @@ The main features of this protocol are:
 * [Injection](https://github.com/wAOndering/StereoProtocol/wiki/Calibration_anesthesia)
 
 ### [Shortcuts](https://github.com/wAOndering/StereoProtocol/wiki/Shortcuts)
-
+## Video list
 ## Workflow overview
