@@ -22,6 +22,11 @@ _by using the ferrule as a cannula holder or using it to hold custom made cannul
     * to perform  craniotomy for downstream imaging of physiology (0.5mm diameter and above)
 
 ## Syringe
+* Syringe installation
+* Calibration with software
+* Loading drug or virus
+* Important consideration
+
 ## Ferrule
 
 The process presented here is done with a fiber optic cannula ([CFML12L10](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=6036&pn=CFML12L10)). This can be performed with:
