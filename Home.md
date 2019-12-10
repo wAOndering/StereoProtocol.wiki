@@ -15,18 +15,18 @@ The main features of this protocol are:
 
 ## Navigation tips
 * `ctl+click`  to open links in new tab (blue/underline blue text)
-* `Settings/playback speed` change the playback speed for [videos](https://github.com/wAOndering/StereoProtocol/wiki/Home#video-list). Videos are recorded in realtime to provide an estimate of the time required per operation.
+* `Settings/playback speed` change the playback speed for [videos](https://github.com/wAOndering/StereoProtocol/wiki/Home#video-list). _Videos are recorded in realtime to provide an estimate of the time required per operation._
 
 ## Contents
 
 ### Home
 ### Setup
-* [stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Setup#stereotax-setup)
-* [anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Setup#anesthesia-setup)
+* [Stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Setup#stereotax-setup)
+* [Anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Setup#anesthesia-setup)
 
 ### Calibration
-* [stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#stereotax-calibration)
-* [anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#anesthesia-calibration)
+* [Stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#stereotax-calibration)
+* [Anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#anesthesia-calibration)
 
 ### Surgery
 * [Animal placement in the frame]()
