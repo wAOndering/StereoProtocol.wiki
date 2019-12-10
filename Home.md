@@ -15,7 +15,7 @@ The main features of this protocol are:
 
 ## Navigation tips
 * `ctl+click`  to open links in new tab (blue/underline blue text)
-* `Settings/playback speed` change the play back speed for [videos](https://github.com/wAOndering/StereoProtocol/wiki/Home#video-list). Videos are recorded in realtime to provide an estimate of the time required per operation.
+* `Settings/playback speed` change the playback speed for [videos](https://github.com/wAOndering/StereoProtocol/wiki/Home#video-list). Videos are recorded in realtime to provide an estimate of the time required per operation.
 
 ## Contents
 
