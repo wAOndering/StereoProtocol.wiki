@@ -2,6 +2,11 @@
 [Anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Setup#anesthesia-setup)
 
 # Stereotax setup
+[Drill](https://github.com/wAOndering/StereoProtocol/wiki/Setup#drill) // 
+[Ferrule](https://github.com/wAOndering/StereoProtocol/wiki/Setup#ferrule) // 
+[Syringe](https://github.com/wAOndering/StereoProtocol/wiki/Setup#syringe) // 
+
+
 The main tools for the stereotax are :
 <img src="https://github.com/wAOndering/StereoProtocol/wiki/images/toolsAll.png" width="750">
 1. The drill:
@@ -16,6 +21,9 @@ _by using heat-shrink tubing around the GRIN lens where the ferrule will hold th
     * cannula implantation  
 _by using the ferrule as a cannula holder or using it to hold custom made cannula hodlers_
 
+## Drill
+## Ferrule
+## Syringe
 
 
 # Anesthesia setup
