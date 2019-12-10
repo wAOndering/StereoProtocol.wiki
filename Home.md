@@ -16,7 +16,7 @@ The main features of this protocol are:
 * [stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Setup_stereotax)
 * [anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Setup_anesthesia)
 
-### [Calibration]
+### Calibration
 * [stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Calibration_stereotax)
 * [anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Calibration_anesthesia)
 
@@ -27,4 +27,4 @@ The main features of this protocol are:
 
 ### [Shortcuts](https://github.com/wAOndering/StereoProtocol/wiki/Shortcuts)
 
-## Overview workflow
+## Workflow overview
