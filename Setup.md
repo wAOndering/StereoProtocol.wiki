@@ -1,5 +1,5 @@
-[stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Setup#stereotax-setup)
-[anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Setup#anesthesia-setup)
+[Stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Setup#stereotax-setup) // 
+[Anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Setup#anesthesia-setup)
 
 # Stereotax setup
 The main tools for the stereotax are :
