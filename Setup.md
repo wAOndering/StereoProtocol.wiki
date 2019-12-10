@@ -31,6 +31,9 @@ The process presented here is done with a fiber optic cannula ([CFML12L10](https
 
 _Note: for fiber optic cannula tapered fiber could also be considered and advantageous for some application_ [article](https://www.nature.com/articles/s41598-018-22790-z)
 
+<a href="https://drive.google.com/open?id=1LK0TTj7fifvsTdgmTtgx6zLej1gBYAU9" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/ferrule.jpg" 
+width="750" border="10" /></a>
+
 ## Drill
 
 # Anesthesia setup
