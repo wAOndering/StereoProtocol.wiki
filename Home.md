@@ -10,11 +10,14 @@
    
 **`IMPORTANT: Those procedures must be approved by Institutional Animal Care and Use Committee (IACUC) and  Institutional Biosafety Committee (IBC)`**
 
+
+
 This is an overview of a protocol for mouse stereotaxic surgeries. 
 The main features of this protocol are:
 * Stereotaxic robot ([external product website](https://www.cambridgeneurotech.com/robotic-stereotaxic-surgery))
 * Low-flow anesthesia unit ([external product website](https://www.kentscientific.com/products/somnosuite/))
-
+## Workflow overview
+<img src="https://github.com/wAOndering/StereoProtocol/wiki/images/overview.png" width="750">
 ## Navigation tips
 * `ctl+click`  to open links in new tab (blue/underline blue text)
 * `Settings/playback speed` change the playback speed for [videos](https://github.com/wAOndering/StereoProtocol/wiki/Home#video-list). _Videos are recorded in realtime to provide an estimate of the time required per operation._
@@ -45,4 +48,4 @@ The main features of this protocol are:
 * `Anesthesia Unit:` setting up the anesthesia unit ([not yet available]())
 * `Surgery:` example surgery for virus injection and cannula implantation ([not yet available]())
 * `Surgery:` example surgery for craniotomy ([not yet available]())
-## Workflow overview
+
