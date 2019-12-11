@@ -40,13 +40,15 @@ _Note: for fiber optic cannula tapered fiber could also be considered and advant
 width="750" border="10" /></a>
 
 ## Drill
-_make a comment on the type of drill bits and the type of application to be performed and where to find replacment_  
+
+<a href="https://drive.google.com/file/d/1DWO49LkWJk6fd_xiWIU50M7pFOIjHI5V" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/drill.jpg" 
+width="750" border="10" /></a>
   
 **criteria for end mill**:
 * square miniature end mill (available from [Harvey Tool](http://www.harveytool.com/cat/Square-Miniature-End-Mills/Miniature-End-Mills/Browse-Our-Products_255.aspx) or [McMaster-Carr - carbide square end mills](https://www.mcmaster.com/end-mills))
 * shank diameter of the end mill 3/32 (2.35mm) to fit the drill. The end mill can be milled down if the only shank diameter is wider than 3/32 (eg. 1/8”). 
 
-**eg.** [cat. 13908](http://www.harveytool.com/ToolTechInfo.aspx?ToolNumber=13908) is good for a precise cranial window with a small diameter.
+**eg.** [cat. 13908](http://www.harveytool.com/ToolTechInfo.aspx?ToolNumber=13908) is good for a precise cranial window with a small diameter - the cutter diameter is 0.2 mm.
 
 # Anesthesia setup
 The default settings described below are for using isofluorane and room air
