@@ -45,6 +45,7 @@ The main features of this protocol are:
 * `Cannula & Ferrule:` setting them up ([video](https://drive.google.com/open?id=1LK0TTj7fifvsTdgmTtgx6zLej1gBYAU9))
 * `Calibration:` stereotaxic tools calibration on a reference point ([video](https://drive.google.com/open?id=1mhI4J2oaV2arqhoE9Om3m_zilhrMeRT9))
 * `Calibration:` Drill and Syringe auto-calibration (no cannula should be present) ([not yet available]())
+* `Bregma Finder:` use the camera so that the bregma finder can easily access bregma ([not yet available]())
 * `Anesthesia Unit:` setting up the anesthesia unit ([not yet available]())
 * `Surgery:` example surgery for virus injection and cannula implantation ([not yet available]())
 * `Surgery:` example surgery for craniotomy ([not yet available]())
