@@ -37,6 +37,7 @@ The main features of this protocol are:
 
 ### Shortcuts ([list](https://github.com/wAOndering/StereoProtocol/wiki/Shortcuts))
 ## Video list
+* `Syringe:` setting up and loading the syringe ([video]())
 * `Drill:` changing the end mill ([video](https://drive.google.com/file/d/1DWO49LkWJk6fd_xiWIU50M7pFOIjHI5V))
 * `Cannula & Ferrule:` setting them up ([video](https://drive.google.com/open?id=1LK0TTj7fifvsTdgmTtgx6zLej1gBYAU9))
 * `Calibration:` stereotaxic tools calibration on a reference point ([video](https://drive.google.com/open?id=1mhI4J2oaV2arqhoE9Om3m_zilhrMeRT9))
