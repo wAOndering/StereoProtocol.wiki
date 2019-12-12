@@ -27,6 +27,9 @@ _by using the ferrule as a cannula holder or using it to hold custom made cannul
 * Loading drug or virus
 * Important consideration
 
+<a href="https://drive.google.com/open?id=1LK0TTj7fifvsTdgmTtgx6zLej1gBYAU9" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/syringe.jpg" 
+width="750" border="10" /></a>
+
 ## Ferrule
 
 The process presented here is done with a fiber optic cannula ([CFML12L10](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=6036&pn=CFML12L10)). This can be performed with:
