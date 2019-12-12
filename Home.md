@@ -27,10 +27,18 @@ The main features of this protocol are:
 ### Home
 ### Setup
 * [Stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Setup#stereotax-setup)
+    * syringe
+    * drill
+    * ferrule
+    * bregma
+         * automatic bregma finder
+         * manual bregma finder
 * [Anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Setup#anesthesia-setup)
 
 ### Calibration
 * [Stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#stereotax-calibration)
+    * manual calibration for (syringe, ferrule and drill)
+    * automatic calibration for (syringe and drill)
 * [Anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#anesthesia-calibration)
 
 ### Surgery
