@@ -8,7 +8,7 @@
 
 **`DISCLAIMER: this resource should be viewed as an add-on to standard protocol for rodent stereotaxic surgeries. Standard protocols have been published earlier` ([Cetin et al., Nat. Protocol. 2007](https://www.nature.com/articles/nprot.2006.450.pdf?origin=ppub)`, and others).`**  
    
-**`IMPORTANT: Those procedures must be approved by Institutional Animal Care and Use Committee (IACUC) and  Institutional Biosafety Committee (IBC)`**
+**`IMPORTANT: Those procedures must be approved by Institutional Animal Care and Use Committee (IACUC) and  Institutional Biosafety Committee (IBC) and performed under aseptic conditions described in those approved procedures`**
 
 
 
