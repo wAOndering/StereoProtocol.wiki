@@ -41,10 +41,11 @@ The main features of this protocol are:
     * automatic calibration for (syringe and drill)
 * [Anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#anesthesia-calibration)
 
-### Surgery
+### Application
 * [Animal placement in the frame]()
-* [Cranial window]()
 * [Injection]()
+* [Cranial window]()
+* [Cannula implantation]
 
 ### Shortcuts ([list](https://github.com/wAOndering/StereoProtocol/wiki/Shortcuts))
 ## Video list
