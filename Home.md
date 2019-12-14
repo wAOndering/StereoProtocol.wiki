@@ -16,8 +16,9 @@ This is an overview of a protocol for mouse stereotaxic surgeries.
 The main features of this protocol are:
 * Stereotaxic robot ([external product website](https://www.cambridgeneurotech.com/robotic-stereotaxic-surgery))
 * Low-flow anesthesia unit ([external product website](https://www.kentscientific.com/products/somnosuite/))
-## Workflow overview
-<img src="https://github.com/wAOndering/StereoProtocol/wiki/images/overview.png" width="750">
+## Workflow overview  
+<img src="https://github.com/wAOndering/StereoProtocol/wiki/images/overview.png" width="750">  
+
 ## Navigation tips
 * `ctl+click`  to open links in new tab (blue/underline blue text)
 * `Settings/playback speed` change the playback speed for [videos](https://github.com/wAOndering/StereoProtocol/wiki/Home#video-list). _Videos are recorded in realtime to provide an estimate of the time required per operation._
@@ -39,13 +40,14 @@ The main features of this protocol are:
 * [Stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#stereotax-calibration)
     * manual calibration for (syringe, ferrule and drill)
     * automatic calibration for (syringe and drill)
+    * automatic calibration for (ferrule and drill)
 * [Anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#anesthesia-calibration)
 
 ### Application
 * [Animal placement in the frame]()
 * [Injection]()
 * [Cranial window]()
-* [Cannula implantation]
+* [Cannula implantation]()
 
 ### Shortcuts ([list](https://github.com/wAOndering/StereoProtocol/wiki/Shortcuts))
 ## Video list
