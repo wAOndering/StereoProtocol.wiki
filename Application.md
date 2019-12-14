@@ -13,7 +13,7 @@ _this include optical fiber cannula, plastic cannula for drug delivery and GRIN 
 * `step4:` Cannula implantation
 * `step5:` End of surgery
 
-# Viral delivery and cannula implantation only
+# Viral delivery and cannula implantation
 _this combine both of the viral procedure and the cannula implantation described above_
 * `step1:` Anesthesia
 * `step2:` Calibration: drill / syringe / ferrule (manual calibration)
