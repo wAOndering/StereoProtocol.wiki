@@ -1,5 +1,32 @@
-# Viral injection
-* anesthesia
-* calibration of drill and syringe
-* suture
-#
+# Viral delivery only
+* `step1:` Anesthesia
+* `step2:` Calibration: drill and syringe (auto or manual calibration)
+* `step3:` Drill skull
+* `step4:` Injection with a syringe
+* `step5:` End of surgery
+
+# Cannula implantation only
+_this include optical fiber cannula, plastic cannula for drug delivery and GRIN lens_
+* `step1:` Anesthesia
+* `step2:` Calibration: drill and ferrule (auto or manual calibration)
+* `step3:` Drill skull
+* `step4:` Cannula implantation
+* `step5:` End of surgery
+
+# Viral delivery and cannula implantation only
+_this combine both of the viral procedure and the cannula implantation described above_
+* `step1:` Anesthesia
+* `step2:` Calibration: drill / syringe / ferrule (manual calibration)
+* `step3:` Drill skull
+* `step4a:` Injection with a syringe
+* `step4b:` Cannula implantation
+* `step5:` End of surgery
+
+# Craniotomy
+* `step1:` Anesthesia
+* `step2:` Calibration: drill / syringe / ferrule (manual calibration)
+* `step3:` Drill skull
+* `step4:` End of surgery
+
+### important 
+* other type of viral devlivery like inotophoresis can be performed by removing the injector and mounting a dedicated system that can be calibrated in an identical fashion as the syringe/injector provided
