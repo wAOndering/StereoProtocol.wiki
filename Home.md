@@ -17,7 +17,7 @@ The main features of this protocol are:
 * Stereotaxic robot ([external product website](https://www.cambridgeneurotech.com/robotic-stereotaxic-surgery))
 * Low-flow anesthesia unit ([external product website](https://www.kentscientific.com/products/somnosuite/))
 ## Workflow overview  
-<img src="https://github.com/wAOndering/StereoProtocol/wiki/images/overview.png" width="750">  
+<img src="https://github.com/wAOndering/StereoProtocol/wiki/images/overview.png" width="750">
 
 ## Navigation tips
 * `ctl+click`  to open links in new tab (blue/underline blue text)
