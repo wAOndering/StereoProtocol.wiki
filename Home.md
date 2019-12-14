@@ -2,7 +2,8 @@
 [Navigation tips](https://github.com/wAOndering/StereoProtocol/wiki/Home#navigation-tips) //
 [Contents](https://github.com/wAOndering/StereoProtocol/wiki/Home#contents) //
 [Worflow](https://github.com/wAOndering/StereoProtocol/wiki/Home#workflow-overview) //
-[Video list](https://github.com/wAOndering/StereoProtocol/wiki/Home#video-list)
+[Video list](https://github.com/wAOndering/StereoProtocol/wiki/Home#video-list) // 
+[Application](https://github.com/wAOndering/StereoProtocol/wiki/Application)
 
 ## Protocol for adult mouse stereotaxic surgeries
 
@@ -44,10 +45,10 @@ The main features of this protocol are:
 * [Anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#anesthesia-calibration)
 
 ### Application
-* [Animal placement in the frame]()
-* [Injection]()
-* [Cranial window]()
-* [Cannula implantation]()
+* [Viral delivery only](https://github.com/wAOndering/StereoProtocol/wiki/Application#viral-delivery-only)
+* [Cannula implantation only](https://github.com/wAOndering/StereoProtocol/wiki/Application#cannula-implantation-only)
+* [Viral delivery and cannula implantation](https://github.com/wAOndering/StereoProtocol/wiki/Application#viral-delivery-and-cannula-implantation)
+* [Craniotomy](https://github.com/wAOndering/StereoProtocol/wiki/Application#craniotomy)
 
 ### Shortcuts ([list](https://github.com/wAOndering/StereoProtocol/wiki/Shortcuts))
 ## Video list
