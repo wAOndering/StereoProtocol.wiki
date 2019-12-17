@@ -61,3 +61,9 @@ The default settings described below are for using isofluorane and room air
 1. Induction parameters
 2. Sustained parameters
 3. Body temp parameters
+
+<a href="https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/anestsetup.jpg" 
+width="750" border="10" /></a>
+
+
+
