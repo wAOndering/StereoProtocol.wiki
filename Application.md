@@ -1,5 +1,5 @@
 # Viral delivery only
-* `step1a:` Anesthesia ([video]())
+* `step1a:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
 * `step1b:` Mounting the animal in the stereotax ([video]())
 * `step2:` Calibration: drill and syringe (auto or manual calibration)
 * `step3:` Drill skull
@@ -8,7 +8,7 @@
 
 # Cannula implantation only
 _this include optical fiber cannula, plastic cannula for drug delivery and GRIN lens_
-* `step1a:` Anesthesia ([video]())
+* `step1a:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
 * `step1b:` Mounting the animal in the stereotax ([video]())
 * `step2:` Calibration: drill and ferrule (auto or manual calibration)
 * `step3:` Drill skull
@@ -17,7 +17,7 @@ _this include optical fiber cannula, plastic cannula for drug delivery and GRIN 
 
 # Viral delivery and cannula implantation
 _this combine both of the viral procedure and the cannula implantation described above_
-* `step1a:` Anesthesia ([video]())
+* `step1a:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
 * `step1b:` Mounting the animal in the stereotax ([video]())
 * `step2:` Calibration: drill / syringe / ferrule (manual calibration)
 * `step3:` Drill skull
@@ -26,11 +26,11 @@ _this combine both of the viral procedure and the cannula implantation described
 * `step5:` End of surgery
 
 # Craniotomy
-* `step1a:` Anesthesia ([video]())
+* `step1a:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
 * `step1b:` Mounting the animal in the stereotax ([video]())
 * `step2:` Calibration: drill / syringe / ferrule (manual calibration)
 * `step3:` Drill skull
 * `step4:` End of surgery
 
 ### important 
-* other type of viral devlivery like inotophoresis can be performed by removing the injector and mounting a dedicated system that can be calibrated in an identical fashion as the syringe/injector provided
+* other types of viral delivery like iontophoresis can be performed by removing the injector and mounting a dedicated system that can be calibrated in an identical fashion as the syringe/injector provided
