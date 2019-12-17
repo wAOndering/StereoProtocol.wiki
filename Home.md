@@ -42,7 +42,6 @@ The main features of this protocol are:
     * manual calibration for (syringe, ferrule and drill)
     * automatic calibration for (syringe and drill)
     * automatic calibration for (ferrule and drill)
-* [Anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#anesthesia-calibration)
 
 ### Application
 * [Mounting the animal in the stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Application#viral-delivery-only)
