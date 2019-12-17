@@ -45,6 +45,7 @@ The main features of this protocol are:
 * [Anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#anesthesia-calibration)
 
 ### Application
+* [Mounting the animal in the stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Application#viral-delivery-only)
 * [Viral delivery only](https://github.com/wAOndering/StereoProtocol/wiki/Application#viral-delivery-only)
 * [Cannula implantation only](https://github.com/wAOndering/StereoProtocol/wiki/Application#cannula-implantation-only)
 * [Viral delivery and cannula implantation](https://github.com/wAOndering/StereoProtocol/wiki/Application#viral-delivery-and-cannula-implantation)
