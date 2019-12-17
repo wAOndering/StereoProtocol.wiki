@@ -59,6 +59,7 @@ The main features of this protocol are:
 * `Calibration:` Drill and Syringe auto-calibration (no cannula should be present) ([not yet available]())
 * `Bregma Finder:` use the camera so that the bregma finder can easily access bregma ([not yet available]())
 * `Anesthesia Unit:` setting up the anesthesia unit ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
+* `Surgery:` mounting the animal in the stereotax ([video]())
 * `Surgery:` example surgery for virus injection and cannula implantation ([not yet available]())
 * `Surgery:` example surgery for craniotomy ([not yet available]())
 
