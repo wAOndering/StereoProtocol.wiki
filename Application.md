@@ -1,4 +1,8 @@
 # Viral delivery only
+  
+identical as the procedure described [below](https://github.com/wAOndering/StereoProtocol/wiki/Application/_edit#viral-delivery-and-cannula-implantation) and in the [video]() without the cannulation step.  
+  
+
 * `step1a:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
 * `step1b:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/12MlV0L6XHwd_F0QvyP3xqdBdRhA3HQub))
 * `step2:` Calibration: drill and syringe (auto or manual calibration)
@@ -26,6 +30,9 @@ _this combine both of the viral procedure and the cannula implantation described
 * `step5:` End of surgery
 
 # Craniotomy
+  
+see [link](https://github.com/wAOndering/StereoProtocol/wiki/CraniotomyOverview) for details  
+  
 * `step1a:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
 * `step1b:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/12MlV0L6XHwd_F0QvyP3xqdBdRhA3HQub))
 * `step2:` Calibration: drill / syringe / ferrule (manual calibration)
