@@ -35,7 +35,7 @@ _identical as the procedure described [below](https://github.com/wAOndering/Ster
 
 # Viral delivery and cannula implantation
 _this combine both of the viral procedure and the cannula implantation described above_
-<a href="https://drive.google.com/file/d/1sZ-YZ8w7MwJPxLnGLwzOKlnGu3oFYwM0" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/stereoStep2.jpg" 
+<a href="https://drive.google.com/file/d/1pKpVDGUVeFufIwoJqBJJnenWQLpo6x3o" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/stereoStep2.jpg" 
 width="750" border="10" /></a>
 
 * `step1:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
