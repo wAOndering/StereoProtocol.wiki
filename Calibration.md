@@ -9,4 +9,9 @@ This calibration needs to be performed if/when components (drill/ferrule/light) 
 width="750" border="10" /></a>
 
 ## Initial calibration using autocalibration device
+### Drill and syringe
+<a href="https://drive.google.com/file/d/1sZ-YZ8w7MwJPxLnGLwzOKlnGu3oFYwM0" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/stereoCalDS.jpg" 
+width="750" border="10" /></a>
+
+
 # Anesthesia calibration
