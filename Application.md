@@ -28,6 +28,9 @@ _identical as the procedure described [below](https://github.com/wAOndering/Ster
 
 # Viral delivery and cannula implantation
 _this combine both of the viral procedure and the cannula implantation described above_
+<a href="https://drive.google.com/file/d/1sZ-YZ8w7MwJPxLnGLwzOKlnGu3oFYwM0" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/stereoStep2.jpg" 
+width="750" border="10" /></a>
+
 * `step1:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
 * `step2:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/12MlV0L6XHwd_F0QvyP3xqdBdRhA3HQub))
 * `step3:` Calibration: drill / syringe / ferrule (manual calibration/syncrhonization)
