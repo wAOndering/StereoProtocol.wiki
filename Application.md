@@ -1,6 +1,6 @@
 # Viral delivery only
 * `step1a:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
-* `step1b:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/1EcSLwfUPJEo_XPMBZL6DC8cdPd6KImmH))
+* `step1b:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/12MlV0L6XHwd_F0QvyP3xqdBdRhA3HQub))
 * `step2:` Calibration: drill and syringe (auto or manual calibration)
 * `step3:` Drill skull
 * `step4:` Injection with a syringe
@@ -9,7 +9,7 @@
 # Cannula implantation only
 _this include optical fiber cannula, plastic cannula for drug delivery and GRIN lens_
 * `step1a:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
-* `step1b:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/1EcSLwfUPJEo_XPMBZL6DC8cdPd6KImmH))
+* `step1b:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/12MlV0L6XHwd_F0QvyP3xqdBdRhA3HQub))
 * `step2:` Calibration: drill and ferrule (auto or manual calibration)
 * `step3:` Drill skull
 * `step4:` Cannula implantation
@@ -18,7 +18,7 @@ _this include optical fiber cannula, plastic cannula for drug delivery and GRIN 
 # Viral delivery and cannula implantation
 _this combine both of the viral procedure and the cannula implantation described above_
 * `step1a:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
-* `step1b:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/1EcSLwfUPJEo_XPMBZL6DC8cdPd6KImmH))
+* `step1b:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/12MlV0L6XHwd_F0QvyP3xqdBdRhA3HQub))
 * `step2:` Calibration: drill / syringe / ferrule (manual calibration)
 * `step3:` Drill skull
 * `step4a:` Injection with a syringe
@@ -27,7 +27,7 @@ _this combine both of the viral procedure and the cannula implantation described
 
 # Craniotomy
 * `step1a:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
-* `step1b:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/1EcSLwfUPJEo_XPMBZL6DC8cdPd6KImmH))
+* `step1b:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/12MlV0L6XHwd_F0QvyP3xqdBdRhA3HQub))
 * `step2:` Calibration: drill / syringe / ferrule (manual calibration)
 * `step3:` Drill skull
 * `step4:` End of surgery
