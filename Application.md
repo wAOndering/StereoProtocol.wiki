@@ -1,6 +1,6 @@
 [virus](https://github.com/wAOndering/StereoProtocol/wiki/Application#viral-delivery-only) //
 [cannula](https://github.com/wAOndering/StereoProtocol/wiki/Application#cannula-implantation-only) //
-[virus&cannula](https://github.com/wAOndering/StereoProtocol/wiki/Application#viral-delivery-and-cannula-implantation) //
+[virus&cannula `video`](https://github.com/wAOndering/StereoProtocol/wiki/Application#viral-delivery-and-cannula-implantation) //
 [craniotomy](https://github.com/wAOndering/StereoProtocol/wiki/Application#craniotomy) // 
 [Note](https://github.com/wAOndering/StereoProtocol/wiki/Application#important)
 
