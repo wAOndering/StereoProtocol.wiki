@@ -1,6 +1,6 @@
 # Viral delivery only
   
-_identical as the procedure described [below](https://github.com/wAOndering/StereoProtocol/wiki/Application/_edit#viral-delivery-and-cannula-implantation) and in the [video]() without the cannulation step_ 
+_identical as the procedure described [below](https://github.com/wAOndering/StereoProtocol/wiki/Application/_edit#viral-delivery-and-cannula-implantation) and in the [video](https://drive.google.com/file/d/1pKpVDGUVeFufIwoJqBJJnenWQLpo6x3o) without the cannulation step_ 
   
 * `step1:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
 * `step2:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/12MlV0L6XHwd_F0QvyP3xqdBdRhA3HQub))
@@ -13,7 +13,7 @@ _identical as the procedure described [below](https://github.com/wAOndering/Ster
 
 # Cannula implantation only
 _this include optical fiber cannula, plastic cannula for drug delivery and GRIN lens_   
-_identical as the procedure described [below](https://github.com/wAOndering/StereoProtocol/wiki/Application/_edit#viral-delivery-and-cannula-implantation) and in the [video]() without the cannulation step_ 
+_identical as the procedure described [below](https://github.com/wAOndering/StereoProtocol/wiki/Application/_edit#viral-delivery-and-cannula-implantation) and in the [video](https://drive.google.com/file/d/1pKpVDGUVeFufIwoJqBJJnenWQLpo6x3o) without the cannulation step_ 
  
 
 * `step1:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
