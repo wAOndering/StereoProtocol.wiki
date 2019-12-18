@@ -35,7 +35,7 @@ The main features of this protocol are:
     * bregma
          * automatic bregma finder
          * manual bregma finder
-* [Anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Setup#anesthesia-setup)
+* [Anesthesia](https://github.com/wAOndering/StereoProtocol/wiki/Setup)
 
 ### Calibration
 * [Stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Calibration#stereotax-calibration)
@@ -59,7 +59,7 @@ The main features of this protocol are:
 * `Calibration:` drill and syringe auto-calibration (no cannula should be present) ([not yet available]())
 * `Bregma Finder:` use the camera so that the bregma finder can easily access bregma ([not yet available]())
 * `Anesthesia Unit:` setting up the anesthesia unit ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
-* `Surgery:` mounting the animal in the stereotax ([video]())
+* `Surgery:` mounting the animal in the stereotax ([video](https://drive.google.com/file/d/1EcSLwfUPJEo_XPMBZL6DC8cdPd6KImmH))
 * `Surgery:` example surgery for virus injection and cannula implantation ([not yet available]())
 * `Surgery:` example surgery for craniotomy ([not yet available]())
 
