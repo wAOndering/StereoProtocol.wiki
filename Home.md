@@ -55,7 +55,7 @@ The main features of this protocol are:
 * `Drill:` changing the end mill ([video](https://drive.google.com/file/d/1DWO49LkWJk6fd_xiWIU50M7pFOIjHI5V))
 * `Cannula & Ferrule:` setting them up ([video](https://drive.google.com/open?id=1LK0TTj7fifvsTdgmTtgx6zLej1gBYAU9))
 * `Calibration:` stereotaxic tools calibration on a reference point ([video](https://drive.google.com/open?id=1mhI4J2oaV2arqhoE9Om3m_zilhrMeRT9))
-* `Calibration:` drill and syringe auto-calibration (no cannula should be present) ([not yet available]())
+* `Calibration:` drill and syringe auto-calibration (no cannula should be present) ([video](https://drive.google.com/file/d/1sZ-YZ8w7MwJPxLnGLwzOKlnGu3oFYwM0))
 * `Bregma Finder:` use the camera so that the bregma finder can easily access bregma ([not yet available]())
 * `Anesthesia Unit:` setting up the anesthesia unit ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
 * `Surgery:` mounting the animal in the stereotax ([video](https://drive.google.com/file/d/12MlV0L6XHwd_F0QvyP3xqdBdRhA3HQub))
