@@ -53,7 +53,7 @@ width="750" border="10" /></a>
 
 **eg.** [cat. 13908](http://www.harveytool.com/ToolTechInfo.aspx?ToolNumber=13908) is good for a precise cranial window with a small diameter - the cutter diameter is 0.2 mm.
 
-<a href="https://github.com/wAOndering/StereoProtocol/wiki/images/CraniotomyOverview.md" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/carniotomy.jpg" 
+<a href="https://github.com/wAOndering/StereoProtocol/wiki/CraniotomyOverview#in-tools-menu-set-microdrive-speed" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/carniotomy.jpg" 
 width="750" border="10" /></a>
 
 # Anesthesia setup
