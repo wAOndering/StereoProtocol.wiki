@@ -1,3 +1,4 @@
+<img src="https://github.com/wAOndering/StereoProtocol/wiki/images/carniotomy.jpg" width="750">
 Use a 0.2mm drill bit (cat#13908,Harvey Tool - machineshop to fit the drill)
 ## Parameters
 	* For S1 center 	AP=-2.0, ML=-3.5	Circle = 1.50 mm
