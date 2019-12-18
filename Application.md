@@ -1,3 +1,10 @@
+[virus](https://github.com/wAOndering/StereoProtocol/wiki/Application#viral-delivery-only) //
+[cannula](https://github.com/wAOndering/StereoProtocol/wiki/Application#cannula-implantation-only) //
+[virus&cannula](https://github.com/wAOndering/StereoProtocol/wiki/Application#viral-delivery-and-cannula-implantation) //
+[craniotomy](https://github.com/wAOndering/StereoProtocol/wiki/Application#craniotomy) // 
+[Note](https://github.com/wAOndering/StereoProtocol/wiki/Application#important)
+
+
 # Viral delivery only
   
 _identical as the procedure described [below](https://github.com/wAOndering/StereoProtocol/wiki/Application/_edit#viral-delivery-and-cannula-implantation) and in the [video](https://drive.google.com/file/d/1pKpVDGUVeFufIwoJqBJJnenWQLpo6x3o) without the cannulation step_ 
