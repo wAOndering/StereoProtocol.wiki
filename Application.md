@@ -1,6 +1,6 @@
 # Viral delivery only
   
-identical as the procedure described [below](https://github.com/wAOndering/StereoProtocol/wiki/Application/_edit#viral-delivery-and-cannula-implantation) and in the [video]() without the cannulation step.  
+_identical as the procedure described [below](https://github.com/wAOndering/StereoProtocol/wiki/Application/_edit#viral-delivery-and-cannula-implantation) and in the [video]() without the cannulation step._ 
   
 
 * `step1a:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
@@ -31,7 +31,7 @@ _this combine both of the viral procedure and the cannula implantation described
 
 # Craniotomy
   
-see [link](https://github.com/wAOndering/StereoProtocol/wiki/CraniotomyOverview) for details  
+_see [link](https://github.com/wAOndering/StereoProtocol/wiki/CraniotomyOverview) for details_  
   
 * `step1a:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
 * `step1b:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/12MlV0L6XHwd_F0QvyP3xqdBdRhA3HQub))
