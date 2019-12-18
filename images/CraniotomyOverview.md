@@ -1,4 +1,4 @@
-<a href="https://github.com/wAOndering/StereoProtocol/wiki/images/CraniotomyOverview.md" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/carniotomy.jpg" 
+<a href="https://github.com/wAOndering/StereoProtocol/wiki/CraniotomyOverview#in-tools-menu-set-microdrive-speed" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/carniotomy.jpg" 
 width="750" border="10" /></a>
 Use a 0.2mm drill bit (cat#13908,Harvey Tool - machineshop to fit the drill)
 
