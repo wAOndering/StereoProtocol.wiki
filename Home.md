@@ -44,7 +44,6 @@ The main features of this protocol are:
     * automatic calibration for (ferrule and drill)
 
 ### Application
-* [Mounting the animal in the stereotax](https://github.com/wAOndering/StereoProtocol/wiki/Application#viral-delivery-only)
 * [Viral delivery only](https://github.com/wAOndering/StereoProtocol/wiki/Application#viral-delivery-only)
 * [Cannula implantation only](https://github.com/wAOndering/StereoProtocol/wiki/Application#cannula-implantation-only)
 * [Viral delivery and cannula implantation](https://github.com/wAOndering/StereoProtocol/wiki/Application#viral-delivery-and-cannula-implantation)
@@ -59,7 +58,7 @@ The main features of this protocol are:
 * `Calibration:` drill and syringe auto-calibration (no cannula should be present) ([not yet available]())
 * `Bregma Finder:` use the camera so that the bregma finder can easily access bregma ([not yet available]())
 * `Anesthesia Unit:` setting up the anesthesia unit ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
-* `Surgery:` mounting the animal in the stereotax ([video](https://drive.google.com/file/d/1EcSLwfUPJEo_XPMBZL6DC8cdPd6KImmH))
+* `Surgery:` mounting the animal in the stereotax ([video](https://drive.google.com/file/d/12MlV0L6XHwd_F0QvyP3xqdBdRhA3HQub))
 * `Surgery:` example surgery for virus injection and cannula implantation ([not yet available]())
 * `Surgery:` example surgery for craniotomy ([not yet available]())
 
