@@ -9,8 +9,8 @@
   
 _identical as the procedure described [below](https://github.com/wAOndering/StereoProtocol/wiki/Application/_edit#viral-delivery-and-cannula-implantation) and in the [video](https://drive.google.com/file/d/1pKpVDGUVeFufIwoJqBJJnenWQLpo6x3o) without the cannulation step_ 
   
-* `step1:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
-* `step2:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/12MlV0L6XHwd_F0QvyP3xqdBdRhA3HQub))
+* `step1:` Anesthesia ([video](https://drive.google.com/file/d/1iPxGbAt6H-EiAPT_LqaWG8A6cqo9KiwK/view?usp=sharing))
+* `step2:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/10tQ-L_OI_Dz7p62FPQKmgTnYvOUyD8W8/view?usp=sharing))
 * `step3:` Calibration: drill and syringe (auto or manual calibration/synchronization)
 * `step4`: Tilt and scaling adjustment (with the syringe needle)
 * `step5:` Planning of the location of the implantation on the Atlas
@@ -20,11 +20,11 @@ _identical as the procedure described [below](https://github.com/wAOndering/Ster
 
 # Cannula implantation only
 _this include optical fiber cannula, plastic cannula for drug delivery and GRIN lens_   
-_identical as the procedure described [below](https://github.com/wAOndering/StereoProtocol/wiki/Application/_edit#viral-delivery-and-cannula-implantation) and in the [video](https://drive.google.com/file/d/1pKpVDGUVeFufIwoJqBJJnenWQLpo6x3o) without the cannulation step_ 
+_identical as the procedure described [below](https://github.com/wAOndering/StereoProtocol/wiki/Application/_edit#viral-delivery-and-cannula-implantation) and in the [video](https://drive.google.com/file/d/1iPxGbAt6H-EiAPT_LqaWG8A6cqo9KiwK/view?usp=sharing) without the cannulation step_ 
  
 
-* `step1:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
-* `step2:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/12MlV0L6XHwd_F0QvyP3xqdBdRhA3HQub))
+* `step1:` Anesthesia ([video](https://drive.google.com/file/d/1iPxGbAt6H-EiAPT_LqaWG8A6cqo9KiwK/view?usp=sharing))
+* `step2:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/10tQ-L_OI_Dz7p62FPQKmgTnYvOUyD8W8/view?usp=sharing))
 * `step3:` Calibration: drill and ferrule (auto or manual calibration/synchronization)
 * `step4`: Tilt and scaling adjustment (with the cannula tip or drill tip // go with the smaller diameter tool)
 * `step5:` Planning of the location of the implantation on the Atlas
@@ -38,8 +38,8 @@ _this combine both of the viral procedure and the cannula implantation described
 <a href="https://drive.google.com/file/d/1VTDxl3SqLHBnzZTope_5nyRsoXdvroHd/view?usp=sharing" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/stereoStep2.jpg" 
 width="750" border="10" /></a>
 
-* `step1:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
-* `step2:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/12MlV0L6XHwd_F0QvyP3xqdBdRhA3HQub))
+* `step1:` Anesthesia ([video](https://drive.google.com/file/d/1iPxGbAt6H-EiAPT_LqaWG8A6cqo9KiwK/view?usp=sharing))
+* `step2:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/10tQ-L_OI_Dz7p62FPQKmgTnYvOUyD8W8/view?usp=sharing))
 * `step3:` Calibration: drill / syringe / ferrule (manual calibration/syncrhonization)
 * `step4`: Tilt and scaling adjustment (with the syringe needle)
 * `step5:` Planning of the location of the implantation on the Atlas
@@ -53,8 +53,8 @@ width="750" border="10" /></a>
   
 _see [link](https://github.com/wAOndering/StereoProtocol/wiki/CraniotomyOverview) for details_  
   
-* `step1:` Anesthesia ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
-* `step2:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/12MlV0L6XHwd_F0QvyP3xqdBdRhA3HQub))
+* `step1:` Anesthesia ([video](https://drive.google.com/file/d/1iPxGbAt6H-EiAPT_LqaWG8A6cqo9KiwK/view?usp=sharing))
+* `step2:` Mounting the animal in the stereotax ([video](https://drive.google.com/file/d/10tQ-L_OI_Dz7p62FPQKmgTnYvOUyD8W8/view?usp=sharing))
 * `step3`: Tilt and scaling adjustment (with the drill end mill)
 * `step4:` Planning of the location of the cranial window
 * `step5:` Drill skull

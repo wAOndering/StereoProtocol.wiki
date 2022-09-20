@@ -27,7 +27,7 @@ _by using the ferrule as a cannula holder or using it to hold custom made cannul
 * Loading drug or virus
 * Important consideration
 
-<a href="https://drive.google.com/file/d/1MUo-MxGboL5DXvsvck5eJetRmVSp5D_s" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/syringe.jpg" 
+<a href="https://drive.google.com/file/d/13xGiphXz0I-1npAIT3K_vQsoK0OppIFY/view?usp=sharing" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/syringe.jpg" 
 width="750" border="10" /></a>
 
 ## Ferrule
