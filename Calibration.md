@@ -5,12 +5,12 @@
 ## Initial calibration on a reference point
 This calibration needs to be performed if/when components (drill/ferrule/light) have been moved since the last calibration.
 
-<a href="https://drive.google.com/open?id=1mhI4J2oaV2arqhoE9Om3m_zilhrMeRT9" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/calibTools1.jpg" 
+<a href="https://drive.google.com/file/d/1NWWE8LdBryuAIyfhchGy5SmOPBbExbMx/view?usp=sharing" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/calibTools1.jpg" 
 width="750" border="10" /></a>
 
 ## Initial calibration using autocalibration device
 ### Drill and syringe
-<a href="https://drive.google.com/file/d/1sZ-YZ8w7MwJPxLnGLwzOKlnGu3oFYwM0" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/stereoCalDS.jpg" 
+<a href="https://drive.google.com/file/d/1TJxCI1yuy2eOh9lj0h29BOAv-CSYfY7R/view?usp=sharing" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/stereoCalDS.jpg" 
 width="750" border="10" /></a>
 
 

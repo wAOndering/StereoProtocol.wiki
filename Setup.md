@@ -39,12 +39,12 @@ The process presented here is done with a fiber optic cannula ([CFML12L10](https
 
 _Note: for fiber optic cannula tapered fiber could also be considered and advantageous for some application_ [article](https://www.nature.com/articles/s41598-018-22790-z)
 
-<a href="https://drive.google.com/open?id=1LK0TTj7fifvsTdgmTtgx6zLej1gBYAU9" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/ferrule.jpg" 
+<a href="https://drive.google.com/file/d/1KrZ0hcHPJH7CwuVfi5-hRQP6kYpbPhk3/view?usp=sharing" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/ferrule.jpg" 
 width="750" border="10" /></a>
 
 ## Drill
 
-<a href="https://drive.google.com/file/d/1DWO49LkWJk6fd_xiWIU50M7pFOIjHI5V" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/drill.jpg" 
+<a href="https://drive.google.com/file/d/1Xlksfkl_gXLWSwBNwnMzUungGM_tKace/view?usp=sharing" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/drill.jpg" 
 width="750" border="10" /></a>
   
 **criteria for end mill**:
@@ -62,7 +62,7 @@ The default settings described below are for using isofluorane and room air
 2. Sustained parameters
 3. Body temp parameters
 
-<a href="https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/anestsetup.jpg" 
+<a href="https://drive.google.com/file/d/1iPxGbAt6H-EiAPT_LqaWG8A6cqo9KiwK/view?usp=sharing" target="_blank"><img src="https://github.com/wAOndering/StereoProtocol/wiki/images/anestsetup.jpg" 
 width="750" border="10" /></a>
 
 

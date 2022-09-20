@@ -51,14 +51,14 @@ The main features of this protocol are:
 
 ### Shortcuts ([list](https://github.com/wAOndering/StereoProtocol/wiki/Shortcuts))
 ## Video list
-* `Syringe:` setting up and loading the syringe ([video](https://drive.google.com/file/d/1MUo-MxGboL5DXvsvck5eJetRmVSp5D_s))
-* `Drill:` changing the end mill ([video](https://drive.google.com/file/d/1DWO49LkWJk6fd_xiWIU50M7pFOIjHI5V))
-* `Cannula & Ferrule:` setting them up ([video](https://drive.google.com/open?id=1LK0TTj7fifvsTdgmTtgx6zLej1gBYAU9))
-* `Calibration:` stereotaxic tools calibration on a reference point ([video](https://drive.google.com/open?id=1mhI4J2oaV2arqhoE9Om3m_zilhrMeRT9))
-* `Calibration:` drill and syringe auto-calibration (no cannula should be present) ([video](https://drive.google.com/file/d/1sZ-YZ8w7MwJPxLnGLwzOKlnGu3oFYwM0))
+* `Syringe:` setting up and loading the syringe ([video](https://drive.google.com/file/d/13xGiphXz0I-1npAIT3K_vQsoK0OppIFY/view?usp=sharing))
+* `Drill:` changing the end mill ([video](https://drive.google.com/file/d/1Xlksfkl_gXLWSwBNwnMzUungGM_tKace/view?usp=sharing))
+* `Cannula & Ferrule:` setting them up ([video](https://drive.google.com/file/d/1KrZ0hcHPJH7CwuVfi5-hRQP6kYpbPhk3/view?usp=sharing))
+* `Calibration:` stereotaxic tools calibration on a reference point ([video](https://drive.google.com/file/d/1NWWE8LdBryuAIyfhchGy5SmOPBbExbMx/view?usp=sharing))
+* `Calibration:` drill and syringe auto-calibration (no cannula should be present) ([video](https://drive.google.com/file/d/1TJxCI1yuy2eOh9lj0h29BOAv-CSYfY7R/view?usp=sharing))
 * `Bregma Finder:` use the camera so that the bregma finder can easily access bregma ([not yet available]())
-* `Anesthesia Unit:` setting up the anesthesia unit ([video](https://drive.google.com/file/d/1RUDzJc31QvWUxjoJ3opIB5TqjeQoqNIQ))
-* `Surgery:` mounting the animal in the stereotax ([video](https://drive.google.com/file/d/12MlV0L6XHwd_F0QvyP3xqdBdRhA3HQub))
-* `Surgery:` example surgery for virus injection and cannula implantation ([video](https://drive.google.com/file/d/1pKpVDGUVeFufIwoJqBJJnenWQLpo6x3o))
+* `Anesthesia Unit:` setting up the anesthesia unit ([video](https://drive.google.com/file/d/1iPxGbAt6H-EiAPT_LqaWG8A6cqo9KiwK/view?usp=sharing))
+* `Surgery:` mounting the animal in the stereotax ([video](https://drive.google.com/file/d/1iPxGbAt6H-EiAPT_LqaWG8A6cqo9KiwK/view?usp=sharing))
+* `Surgery:` example surgery for virus injection and cannula implantation ([video](https://drive.google.com/file/d/1iPxGbAt6H-EiAPT_LqaWG8A6cqo9KiwK/view?usp=sharing))
 * `Surgery:` example surgery for craniotomy ([not yet available]())
 
